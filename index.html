@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAYOM - Style za Hijjab na Mabaibui</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --grey: #6c757d;
+            --cream: #f8f3e6;
+            --turquoise: #40e0d0;
+            --lilac: #c8a2c8;
+            --green: #98fb98;
+            --dark-green: #20b2aa;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: var(--cream);
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%2340e0d0' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--dark-green);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo::before {
+            content: "🌺";
+            font-size: 2.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--grey);
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--turquoise);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--dark-green);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--lilac) 0%, var(--turquoise) 100%);
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='200' height='200' viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='white' fill-opacity='0.1' d='M45.1,38.2c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C44.8,38.1,44.9,38.2,45.1,38.2z M46.5,36.9c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C46.1,36.8,46.3,36.9,46.5,36.9z M47.6,35.5c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C47.3,35.4,47.4,35.5,47.6,35.5z M48.8,34.1c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C48.5,34,48.6,34.1,48.8,34.1z M49.9,32.8c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C49.6,32.7,49.7,32.8,49.9,32.8z M51.1,31.4c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C50.8,31.3,50.9,31.4,51.1,31.4z M52.2,30.1c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C51.9,30,52,30.1,52.2,30.1z M53.4,28.7c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C53.1,28.6,53.2,28.7,53.4,28.7z M54.5,27.4c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C54.2,27.3,54.3,27.4,54.5,27.4z M55.7,26c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C55.4,25.9,55.5,26,55.7,26z M56.8,24.7c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C56.5,24.6,56.6,24.7,56.8,24.7z M58,23.3c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C57.7,23.2,57.8,23.3,58,23.3z M59.1,22c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C58.8,21.9,58.9,22,59.1,22z M60.3,20.6c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C60,20.5,60.1,20.6,60.3,20.6z M61.4,19.3c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C61.1,19.2,61.2,19.3,61.4,19.3z M62.6,17.9c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C62.3,17.8,62.4,17.9,62.6,17.9z M63.7,16.6c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C63.4,16.5,63.5,16.6,63.7,16.6z M64.9,15.2c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C64.6,15.1,64.7,15.2,64.9,15.2z M66,13.9c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C65.7,13.8,65.8,13.9,66,13.9z M62.1,15.2c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C61.8,15.1,61.9,15.2,62.1,15.2z M63.3,16.6c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C62.9,16.5,63.1,16.6,63.3,16.6z M64.4,18c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C64.1,17.9,64.2,18,64.4,18z M65.6,19.3c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C65.3,19.2,65.4,19.3,65.6,19.3z M66.7,20.7c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C66.4,20.6,66.5,20.7,66.7,20.7z M67.9,22.1c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C67.6,22,67.7,22.1,67.9,22.1z M69,23.4c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C68.7,23.3,68.8,23.4,69,23.4z M70.2,24.8c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C69.9,24.7,70,24.8,70.2,24.8z M71.3,26.1c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C71,26,71.1,26.1,71.3,26.1z M72.5,27.5c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C72.2,27.4,72.3,27.5,72.5,27.5z M73.6,28.8c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C73.3,28.7,73.4,28.8,73.6,28.8z M74.8,30.2c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C74.5,30.1,74.6,30.2,74.8,30.2z M76,31.6c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C75.7,31.5,75.8,31.6,76,31.6z M77.1,32.9c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C76.8,32.8,76.9,32.9,77.1,32.9z M78.3,34.3c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C78,34.2,78.1,34.3,78.3,34.3z M79.4,35.6c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C79.1,35.5,79.2,35.6,79.4,35.6z M80.6,37c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C80.3,36.9,80.4,37,80.6,37z M81.7,38.3c0.2,0,0.3-0.2,0.3-0.4c0-0.2-0.2-0.3-0.4-0.3c-0.2,0-0.3,0.2-0.3,0.4C81.4,38.2,81.5,38.3,81.7,38.3z%3E%3C/path%3E%3C/svg%3E");
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-button {
+            background: white;
+            color: var(--dark-green);
+            padding: 1rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Sections */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--dark-green);
+            position: relative;
+        }
+
+        .section-title::after {
+            content: "🌸";
+            display: block;
+            font-size: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        /* About Section */
+        .about {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 3rem;
+            margin: 3rem auto;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .about img {
+            width: 100%;
+            border-radius: 15px;
+            border: 5px solid var(--cream);
+        }
+
+        .about-text h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--dark-green);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        /* Products Grid */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-image {
+            height: 250px;
+            background: linear-gradient(45deg, var(--lilac), var(--turquoise));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            position: relative;
+        }
+
+        .product-image::after {
+            content: "🌺";
+            position: absolute;
+            opacity: 0.3;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-info h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--dark-green);
+            margin-bottom: 0.5rem;
+        }
+
+        .product-info p {
+            color: var(--grey);
+        }
+
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(to bottom, white, var(--cream));
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-item {
+            text-align: center;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .contact-item i {
+            font-size: 2.5rem;
+            color: var(--turquoise);
+            margin-bottom: 1rem;
+        }
+
+        .contact-item h4 {
+            color: var(--dark-green);
+            margin-bottom: 0.5rem;
+        }
+
+        .whatsapp-button {
+            background: #25D366;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 1rem;
+            transition: all 0.3s;
+        }
+
+        .whatsapp-button:hover {
+            background: #128C7E;
+            transform: scale(1.05);
+        }
+
+        /* Social Media */
+        .social-media {
+            background: var(--dark-green);
+            color: white;
+            padding: 4rem 2rem;
+            margin-top: 3rem;
+            position: relative;
+        }
+
+        .social-media::before {
+            content: "🌸 🌺 🌷 🌹 🌼";
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 1.5rem;
+            letter-spacing: 1rem;
+            opacity: 0.3;
+        }
+
+        .social-grid {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .social-link {
+            background: rgba(255,255,255,0.1);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .social-link:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-3px);
+        }
+
+        .social-link i {
+            font-size: 1.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--grey);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        footer a {
+            color: var(--turquoise);
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        /* Floating WhatsApp Button */
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            z-index: 1000;
+            transition: all 0.3s;
+        }
+
+        .floating-whatsapp:hover {
+            transform: scale(1.1);
+            background: #128C7E;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">NAYOM</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Kuhusu</a></li>
+                <li><a href="#products">Bidhaa</a></li>
+                <li><a href="#contact">Mawasiliano</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Karibu NAYOM</h1>
+            <p>Style za Hijjab na Mabaibui ya Kisasa kwa Wanawake wa Zanzibar</p>
+            <a href="#products" class="cta-button">Tazama Bidhaa</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">Kuhusu Mimi</h2>
+        <div class="about">
+            <div>
+                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500&h=500&fit=crop" alt="Khunnaina Mussa">
+            </div>
+            <div class="about-text">
+                <h3>Khunnaina Mussa</h3>
+                <p>Mimi ni mwanamke kutoka <strong>Zanzibar</strong> na ni mmiliki wa kampuni <strong>NAYOM</strong>. Ninajishughulisha na kutengeneza na kusambaza style mbalimbali za hijjab na mabaibui ya kisasa ambazo zinaipa wanawake ya Zanzibar na sehemu nyinginezo.</p>
+                <p>Kwa miaka mingi sasa, nimekuwa nikifundisha na kusambaza style za kisasa za hijjab ambazo zinakidhi matakwa ya dini na kwa sambamba zinaleta uzuri na ustadi wa kipekee.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2 class="section-title">Style za Hijjab na Mabaibui</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h3>Hijjab za Kisasa</h3>
+                    <p>Style mbalimbali za hijjab za kisasa zinazofaa kwa kila tukio na kipindi.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h3>Mabaibui ya Kipekee</h3>
+                    <p>Mabaibui ya asili ya kipekee ya Zanzibar yasiyopatika mahali pengine.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h3>Mafundisho</h3>
+                    <p>Kufundisha style mbalimbali za kupiga hijjab kwa njia za kisasa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Wasiliana Nasi</h2>
+        <div class="contact">
+            <p style="text-align: center; margin-bottom: 2rem;">Tupo hapa kukusaidia kupata style bora za hijjab na mabaibui!</p>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <h4>Simu</h4>
+                    <p>0755765946</p>
+                    <a href="tel:+255755765946" class="whatsapp-button">
+                        <i class="fas fa-phone"></i> Piga Simu
+                    </a>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <h4>WhatsApp</h4>
+                    <p>0755765946</p>
+                    <a href="https://wa.me/255755765946" target="_blank" class="whatsapp-button">
+                        <i class="fab fa-whatsapp"></i> Jumia WhatsApp
+                    </a>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Eneo</h4>
+                    <p>Zanzibar, Tanzania</p>
+                    <p style="color: var(--turquoise); font-weight: 500;">Karibu Duka Letu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <div class="social-media">
+        <h2 class="section-title" style="color: white;">Fuatila Kijamii</h2>
+        <p style="text-align: center; margin-bottom: 1rem;">Tembelea social media zetu kwa style zaidi</p>
+        <div class="social-grid">
+            <a href="https://instagram.com/Nnaynah_08" target="_blank" class="social-link">
+                <i class="fab fa-instagram"></i> @Nnaynah_08
+            </a>
+            <a href="https://tiktok.com/@Nnaynah" target="_blank" class="social-link">
+                <i class="fab fa-tiktok"></i> @Nnaynah
+            </a>
+            <a href="https://youtube.com" target="_blank" class="social-link">
+                <i class="fab fa-youtube"></i> YouTube
+            </a>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/255755765946" target="_blank" class="floating-whatsapp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 <strong>NAYOM</strong> - Haki Zote Zimehifadhiwa</p>
+        <p>Imetengenezwa na <strong>Khunnaina Mussa</strong> kutoka <strong>Zanzibar</strong></p>
+        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">
+            WhatsApp: <a href="https://wa.me/255755765946">0755765946</a>
+        </p>
+    </footer>
+</body>
+</html>
